@@ -1,7 +1,7 @@
 # SD-Anhanguera
-Google: pesquisar por Stripe, fazer o cadastro até a parte das chaves (menu lateral direito)
-Criar novo repositório com README.MD
-Apertar . (vai para o gitdev)
+Google: pesquisar por Stripe, fazer o cadastro até a parte das chaves (menu lateral direito)  
+Criar novo repositório com README.MD  
+Apertar . (vai para o gitdev)  
 Executar e depurar:  
 Criar novo codespace
 No terminal:

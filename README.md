@@ -9,7 +9,7 @@ mkdir app
 mkdir templates  
 mkdir statics  
 cd app  
-new-item __init__.py (ou touch __init__.py)  
+new-item __ init__.py (ou touch __ init__.py) (REMOVER O ESPAÇO ENTRE OS TEXTOS!)  
 new-item stripe_service.py (ou touch stripe_service.py)  
 cd ..  
 cd templates  

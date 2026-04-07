@@ -21,7 +21,7 @@ new-item .env (ou touch .env)
 new-item requirements.txt (ou touch requirements.txt)  
 python -m venv venv  
 venv\Scripts\activate (ou source venv/bin/activate)  
-Adicionar os textos: https://github.com/thalesrmacedo/backendS20/  
+Adicionar os textos: https://github.com/thalesrmacedo/SD-Anhanguera/  
 pip install -r requirements.txt  
 python run.py  
 Colocar pagamento no link após: 127.0.0.1:5000/ (ou app.github.dev/) (SEM O .HTML)  
